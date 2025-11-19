@@ -4,7 +4,14 @@ function Home() {
   return (
     <>
       <h1>Technical Agency</h1>
-      <Link href="/services">Check Services</Link>
+      <ul>
+        <li>
+          <Link href="/services">Check Services</Link>
+        </li>
+        <li>
+          <Link href="/blogs">Check Blogs</Link>
+        </li>
+      </ul>
     </>
   );
 }
