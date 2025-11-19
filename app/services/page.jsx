@@ -1,5 +1,9 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "Services",
+};
+
 function Services() {
   return (
     <>
@@ -7,9 +11,10 @@ function Services() {
       <ul>
         <li>
           <Link href="/services/web-dev">Web Development</Link>
+        </li>
+        <li>
           <Link href="/services/seo">SEO</Link>
         </li>
-        <li></li>
       </ul>
       <Link href="/">Go to Home</Link>
     </>
